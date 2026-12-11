@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261211113225">
+<link rel="stylesheet" href="styles.css?v=20261211133303">
 </head>
 <body>
 
@@ -91,7 +91,7 @@
       <div class="me-story">
         <p class="me-lead">I’m Asal: an AI engineer with a law degree in progress, a soft spot for glitter, and a habit of checking everything twice.</p>
         <p>I grew up in Tehran, where I tutored English, ran my school’s library and organised for a charity against child labour. In 2019 I moved to Amsterdam, did a physics foundation year, and started computer science at VU. Two years in, I switched to artificial intelligence and added a minor in law.</p>
-        <p>Now I’m in Lisbon doing an LL.M. in AI and Law. My thesis asks whether AI makes everyone sound the same, and having lived in three countries and three languages, that question is personal to me. Day to day I build with AI coding agents, and I made this website by hand, sparkles included.</p>
+        <p>Now I’m in Lisbon doing an LL.M. in AI and Law. My thesis asks whether AI makes everyone sound the same, and having lived in three countries and three languages, that question is personal to me. Day to day I build with AI coding agents, and that’s how I made this website, sparkles included.</p>
       </div>
       <ol class="route" aria-label="Where I have lived">
         <li><span class="flag" aria-hidden="true">🇮🇷</span><b>Tehran</b><small>grew up, tutored, ran a library</small></li>
@@ -173,7 +173,7 @@
         <p>Is AI-written text less varied than human writing? I gave five language models (ChatGPT, Llama, Qwen, Gemma and Apertus) the same 1,500 prompts across Q&amp;A, finance and creative writing, and compared their answers with human ones on semantic, lexical and compression diversity.</p>
         <ul class="hl">
           <li>Human baselines from the HC3 and Reddit WritingPrompts datasets; three diversity measures (embedding distance, lexical variety, compression).</li>
-          <li>In factual questions, human answers were more diverse than every aligned model, with effect sizes up to d = 1.72.</li>
+          <li>In the factual domains, human answers were clearly more diverse than the models’ answers, with effect sizes up to d = 1.72.</li>
           <li>The largest effect was aligned versus base Llama on compression (d = −2.12), which points to the alignment step as the cause.</li>
           <li>Paired tests with multiple-comparison correction; every number can be rerun from the saved model responses.</li>
         </ul>
@@ -203,7 +203,7 @@
       </div>
       <figure class="panel ner">
         <p class="ner-s" id="ner">
-          <mark data-l="person">Asal</mark> left <mark data-l="place">Tehran</mark> in <mark data-l="date">2019</mark> to study AI at <mark data-l="org">Vrije Universiteit Amsterdam</mark>, and now lives in <mark data-l="place">Lisbon</mark>.
+          <mark data-l="person">Asal</mark> left <mark data-l="place">Tehran</mark> in <mark data-l="date">2019</mark> to study at <mark data-l="org">Vrije Universiteit Amsterdam</mark>, and now lives in <mark data-l="place">Lisbon</mark>.
         </p>
         <button type="button" class="ner-btn" id="ner-run" hidden>Run the tagger again</button>
         <figcaption>What the pipeline tags, on a sentence about me. On the test set it found entities with an F1 score of <b>0.86</b>.</figcaption>
@@ -289,7 +289,7 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span>© 2026 Asal Ochyan. Hand-written HTML, CSS and JavaScript.</span>
+    <span>© 2026 Asal Ochyan. Built with HTML, CSS, JavaScript and AI coding agents.</span>
     <a href="../index.html">See the louder version of this site</a>
   </div>
 </footer>
@@ -297,6 +297,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="concordance.js?v=20261211113225" defer></script>
-<script src="main.js?v=20261211113225" defer></script>
+<script src="main.js?v=20261211133303" defer></script>
 </body>
 </html>
