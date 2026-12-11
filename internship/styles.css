@@ -415,3 +415,27 @@ img, svg, canvas { display: block; }
 @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
 
 html, body { overflow-x: clip; }
+
+/* ---------- a bit about me (2026-12-11) ---------- */
+.me { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+.me-lead { font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.3; color: var(--ink); font-weight: 600; letter-spacing: -0.015em; max-width: 30ch; }
+.me-story p:not(.me-lead) { max-width: 62ch; }
+.route { list-style: none; margin: 0; padding: 0; position: relative; }
+.route::before { content: ""; position: absolute; left: 21px; top: 24px; bottom: 24px; border-left: 2px dashed var(--pink); }
+.route li { position: relative; display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; align-items: center; padding: 12px 0; }
+.route .flag { grid-row: span 2; width: 44px; height: 44px; display: grid; place-items: center; font-size: 1.5rem; background: var(--paper); border: 2px solid var(--panel-edge); border-radius: 50%; position: relative; }
+.route b { color: var(--ink); font-size: 1.2rem; }
+.route small { color: var(--muted); font-size: .95rem; }
+.very-me { list-style: none; padding: 0; margin: clamp(28px, 4vw, 48px) 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.very-me li {
+  font-weight: 650; font-size: 1rem; padding: 9px 16px; border-radius: 999px; color: #1c1430;
+  border: 2px solid #1c1430; box-shadow: 3px 3px 0 #1c1430; transition: transform .15s ease;
+}
+.very-me li:nth-child(6n+1) { background: #ffd1e6; transform: rotate(-2deg); }
+.very-me li:nth-child(6n+2) { background: #e3d8ff; transform: rotate(1.5deg); }
+.very-me li:nth-child(6n+3) { background: #c8f5e4; transform: rotate(-1deg); }
+.very-me li:nth-child(6n+4) { background: #fff0b8; transform: rotate(2deg); }
+.very-me li:nth-child(6n+5) { background: #d4ecff; transform: rotate(-1.5deg); }
+.very-me li:nth-child(6n+6) { background: #ffe0cc; transform: rotate(1deg); }
+.very-me li:hover { transform: rotate(0) scale(1.06); }
+@media (max-width: 960px) { .me { grid-template-columns: 1fr; } }

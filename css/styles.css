@@ -249,3 +249,14 @@ html, body { overflow-x: clip; }
 
 /* main site: the pink tape crosses the dark one */
 .ticker { transform: rotate(2.2deg); margin-top: -34px; position: relative; z-index: 1; }
+
+/* ---------- personal touches (2026-12-11) ---------- */
+.sum.me-p { margin-top: 14px; }
+.very-me { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.very-me li { font-weight: 700; font-size: 13px; padding: 7px 13px; border-radius: 999px; color: #2a1030; border: 2px solid #2a1030; box-shadow: 2px 2px 0 #2a1030; transition: transform .15s ease; }
+.very-me li:nth-child(5n+1) { background: #ffd1e6; transform: rotate(-2deg); }
+.very-me li:nth-child(5n+2) { background: #e3d8ff; transform: rotate(1.5deg); }
+.very-me li:nth-child(5n+3) { background: #c8f5e4; transform: rotate(-1deg); }
+.very-me li:nth-child(5n+4) { background: #fff0b8; transform: rotate(2deg); }
+.very-me li:nth-child(5n+5) { background: #d4ecff; transform: rotate(-1.5deg); }
+.very-me li:hover { transform: rotate(0) scale(1.06); }
