@@ -272,25 +272,23 @@
     nerIO.observe($('#ner'));
   }
 
-  /* ---------- glitter trail: sparkles follow the cursor (or finger) over the top of the page ---------- */
-  if (!reduce) {
-    const SPARK = ['✦', '✧', '♡', '⋆'];
-    const SC = ['#ff4f98', '#6b3bff', '#f5b324', '#12b386', '#b48cff'];
-    let lastSpark = 0;
-    $('.hero').addEventListener('pointermove', (e) => {
-      if (e.timeStamp - lastSpark < 45) return;
-      lastSpark = e.timeStamp;
+  /* ---------- glitter trail: the same mouse tracker as the main site, across the whole page ---------- */
+  // Mouse and trackpad only (not touch screens), and off when the visitor prefers less motion.
+  if (matchMedia('(pointer: fine)').matches && !reduce) {
+    let last = 0;
+    const glyphs = ['✦', '✧'], colours = ['#ff3ea5', '#b48cff', '#5fb8ff'];
+    addEventListener('pointermove', (e) => {
+      const now = performance.now();
+      if (now - last < 90) return;
+      last = now;
       const s = document.createElement('span');
-      s.className = 'spark';
-      s.textContent = SPARK[(Math.random() * SPARK.length) | 0];
-      s.style.left = e.clientX + 'px';
-      s.style.top = e.clientY + 'px';
-      s.style.color = SC[(Math.random() * SC.length) | 0];
-      s.style.fontSize = 10 + Math.random() * 12 + 'px';
-      s.style.setProperty('--dx', (Math.random() * 40 - 20).toFixed(0) + 'px');
-      s.style.setProperty('--dy', (10 + Math.random() * 30).toFixed(0) + 'px');
+      s.className = 'spk';
+      s.setAttribute('aria-hidden', 'true');
+      s.textContent = glyphs[(Math.random() * 2) | 0];
+      Object.assign(s.style, { left: e.clientX + 'px', top: e.clientY + 'px', color: colours[(Math.random() * 3) | 0] });
+      s.style.setProperty('--dx', Math.random() * 40 - 20 + 'px');
       document.body.appendChild(s);
-      s.addEventListener('animationend', () => s.remove());
+      setTimeout(() => s.remove(), 1000);
     });
   }
 

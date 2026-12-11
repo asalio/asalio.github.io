@@ -354,14 +354,9 @@ img, svg, canvas { display: block; }
 .grades b { color: var(--pink); }
 .toy { border-left-color: var(--pink); }
 
-/* glitter trail */
-.spark {
-  position: fixed; z-index: 70; pointer-events: none; font-size: 14px; line-height: 1;
-  transform: translate(-50%, -50%); animation: spark .9s ease-out forwards;
-}
-@keyframes spark {
-  to { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.3) rotate(120deg); }
-}
+/* glitter trail (same as the main site) */
+.spk { position: fixed; pointer-events: none; z-index: 100; font-size: 11px; opacity: .8; animation: fall 1s ease-out forwards; }
+@keyframes fall { to { transform: translate(var(--dx), 30px) rotate(180deg) scale(.2); opacity: 0; } }
 
 @media (max-width: 680px) {
   .sticker.s1 { top: -10%; right: 0; }
@@ -370,5 +365,5 @@ img, svg, canvas { display: block; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sticker { transform: rotate(var(--r)); }
-  .spark { display: none; }
+  .spk { display: none; }
 }
