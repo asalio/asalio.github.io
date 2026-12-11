@@ -272,6 +272,28 @@
     nerIO.observe($('#ner'));
   }
 
+  /* ---------- glitter trail: sparkles follow the cursor (or finger) over the top of the page ---------- */
+  if (!reduce) {
+    const SPARK = ['✦', '✧', '♡', '⋆'];
+    const SC = ['#ff4f98', '#6b3bff', '#f5b324', '#12b386', '#b48cff'];
+    let lastSpark = 0;
+    $('.hero').addEventListener('pointermove', (e) => {
+      if (e.timeStamp - lastSpark < 45) return;
+      lastSpark = e.timeStamp;
+      const s = document.createElement('span');
+      s.className = 'spark';
+      s.textContent = SPARK[(Math.random() * SPARK.length) | 0];
+      s.style.left = e.clientX + 'px';
+      s.style.top = e.clientY + 'px';
+      s.style.color = SC[(Math.random() * SC.length) | 0];
+      s.style.fontSize = 10 + Math.random() * 12 + 'px';
+      s.style.setProperty('--dx', (Math.random() * 40 - 20).toFixed(0) + 'px');
+      s.style.setProperty('--dy', (10 + Math.random() * 30).toFixed(0) + 'px');
+      document.body.appendChild(s);
+      s.addEventListener('animationend', () => s.remove());
+    });
+  }
+
   /* ---------- a note for developers who open the console ---------- */
   console.log('%cHi! This page is hand-written HTML, CSS and JavaScript: no framework, no tracker.\nThe name is 1,500 dots, one per prompt in my thesis. Try “Align the model”.', 'font: 13px system-ui; color: #6b3bff');
 })();

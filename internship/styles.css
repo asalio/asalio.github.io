@@ -301,3 +301,74 @@ img, svg, canvas { display: block; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* =========================================================
+   Girly Gen Z layer (2026-12-11): pastel glow, gradient buttons,
+   stickers, colourful tags, sparkles. Content and layout unchanged.
+   ========================================================= */
+::selection { background: var(--pink); color: #fff; }
+
+.hero {
+  position: relative; isolation: isolate;
+  background:
+    radial-gradient(38% 55% at 88% 8%, color-mix(in srgb, var(--pink) 20%, transparent), transparent 70%),
+    radial-gradient(32% 48% at 6% 26%, color-mix(in srgb, var(--violet) 16%, transparent), transparent 70%),
+    radial-gradient(30% 42% at 62% 96%, color-mix(in srgb, var(--sun) 16%, transparent), transparent 70%);
+}
+
+.btn:not(.ghost) {
+  background: linear-gradient(120deg, var(--violet), var(--pink));
+  border-color: transparent; color: #fff;
+  box-shadow: 0 8px 22px -10px color-mix(in srgb, var(--pink) 70%, transparent);
+}
+.btn:not(.ghost):hover { box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--pink) 85%, transparent); }
+.btn.ghost:hover { border-color: var(--pink); color: var(--pink); }
+.contact .btn:not(.ghost) { background: linear-gradient(120deg, #fff, #ffe3f0); color: var(--ink); }
+
+/* stickers around the name */
+.stickers { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.sticker {
+  position: absolute; display: inline-flex; align-items: center; gap: 6px;
+  font-size: clamp(.8rem, 1.3vw, 1rem); font-weight: 700; line-height: 1; white-space: nowrap;
+  padding: 9px 14px; border-radius: 999px; color: #1c1430;
+  border: 2px solid #1c1430; box-shadow: 3px 3px 0 #1c1430;
+  animation: bob 5s ease-in-out infinite;
+}
+.sticker.s1 { top: -6%; right: 2%; background: #ffd1e6; --r: 6deg; }
+.sticker.s2 { bottom: -4%; right: 22%; background: #fff0b8; --r: -5deg; animation-delay: -1.6s; }
+.sticker.s3 { bottom: -6%; left: 6%; background: #c8f5e4; --r: 4deg; animation-delay: -3.1s; }
+@keyframes bob { 0%, 100% { transform: rotate(var(--r)) translateY(0); } 50% { transform: rotate(var(--r)) translateY(-6px); } }
+
+/* section headings get a little sparkle */
+.sec h2::after { content: " ✦"; font-size: .45em; vertical-align: .9em; color: var(--pink); }
+.contact h2::after { color: #ffb3d4; }
+
+/* pastel tags, each a different colour */
+.tags li { border-color: transparent; }
+.tags li:nth-child(4n+1) { background: color-mix(in srgb, var(--pink) 16%, var(--paper)); }
+.tags li:nth-child(4n+2) { background: color-mix(in srgb, var(--violet) 14%, var(--paper)); }
+.tags li:nth-child(4n+3) { background: color-mix(in srgb, var(--mint) 18%, var(--paper)); }
+.tags li:nth-child(4n+4) { background: color-mix(in srgb, var(--sun) 22%, var(--paper)); }
+
+.panel { border-radius: 32px; box-shadow: 0 18px 40px -28px color-mix(in srgb, var(--violet) 60%, transparent); }
+.grades b { color: var(--pink); }
+.toy { border-left-color: var(--pink); }
+
+/* glitter trail */
+.spark {
+  position: fixed; z-index: 70; pointer-events: none; font-size: 14px; line-height: 1;
+  transform: translate(-50%, -50%); animation: spark .9s ease-out forwards;
+}
+@keyframes spark {
+  to { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.3) rotate(120deg); }
+}
+
+@media (max-width: 680px) {
+  .sticker.s1 { top: -10%; right: 0; }
+  .sticker.s2 { bottom: -8%; right: 4%; }
+  .sticker.s3 { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticker { transform: rotate(var(--r)); }
+  .spark { display: none; }
+}
