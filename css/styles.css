@@ -260,3 +260,9 @@ html, body { overflow-x: clip; }
 .very-me li:nth-child(5n+4) { background: #fff0b8; transform: rotate(2deg); }
 .very-me li:nth-child(5n+5) { background: #d4ecff; transform: rotate(-1.5deg); }
 .very-me li:hover { transform: rotate(0) scale(1.06); }
+
+/* experience list without hash and status columns (2026-12-11) */
+.row { grid-template-columns: 70px 2fr 1fr; }
+@media (max-width: 900px) { .row { grid-template-columns: 50px 2fr 1fr; } }
+@media (max-width: 600px) { .row { grid-template-columns: 44px 1fr; } .row > span:nth-child(3) { display: none; } }
+.stamp { white-space: nowrap; }
