@@ -30,7 +30,7 @@
       links.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + en.target.id)));
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
-  ['work', 'path', 'skills', 'contact'].forEach((id) => spy.observe(document.getElementById(id)));
+  ['bring', 'work', 'path', 'skills', 'contact'].forEach((id) => spy.observe(document.getElementById(id)));
 
   /* ---------- hero: the name, drawn with 1,500 dots ---------- */
   // One dot per prompt in the thesis. Dots start in many colours and sizes (human variety);

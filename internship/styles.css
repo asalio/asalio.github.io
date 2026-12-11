@@ -367,3 +367,51 @@ img, svg, canvas { display: block; }
   .sticker { transform: rotate(var(--r)); }
   .spk { display: none; }
 }
+
+/* =========================================================
+   More information (2026-12-11): facts strip, what I bring,
+   project highlights.
+   ========================================================= */
+.glance { padding: 0 0 clamp(48px, 7vw, 88px); }
+.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.facts li { background: var(--panel); border: 1px solid var(--panel-edge); border-radius: 22px; padding: 18px 20px; }
+.facts li:nth-child(1) { background: color-mix(in srgb, var(--pink) 12%, var(--paper)); }
+.facts li:nth-child(2) { background: color-mix(in srgb, var(--violet) 11%, var(--paper)); }
+.facts li:nth-child(3) { background: color-mix(in srgb, var(--mint) 14%, var(--paper)); }
+.facts li:nth-child(4) { background: color-mix(in srgb, var(--sun) 18%, var(--paper)); }
+.facts b { display: block; color: var(--ink); font-size: 1.15rem; line-height: 1.25; letter-spacing: -0.01em; }
+.facts span { display: block; color: var(--muted); font-size: .95rem; margin-top: 6px; line-height: 1.4; }
+
+.bring { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 clamp(32px, 5vw, 72px); }
+.bring > div { padding: 22px 0; border-top: 1px solid var(--line); }
+.bring h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.bring h3::before { content: "✦ "; color: var(--pink); }
+.bring p { margin: 0; max-width: 52ch; }
+
+.hl { margin: 6px 0 16px; padding-left: 0; list-style: none; }
+.hl li { position: relative; padding-left: 22px; margin-bottom: 8px; font-size: 1rem; max-width: 60ch; }
+.hl li::before { content: "✦"; position: absolute; left: 0; top: .05em; color: var(--pink); font-size: .85em; }
+.proj-txt .small { font-size: .95rem; color: var(--muted); }
+.proj-txt .small a { color: var(--violet); }
+
+@media (max-width: 960px) {
+  .facts { grid-template-columns: repeat(2, 1fr); }
+  .bring { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .facts { grid-template-columns: 1fr; }
+}
+
+/* ---------- sticker-tape ticker (Gen Z splash, 2026-12-11) ---------- */
+.ticker { overflow: hidden; transform: rotate(-1.6deg); margin: 8px -2vw clamp(40px, 6vw, 72px); padding: 12px 0;
+  background: linear-gradient(90deg, #ff3ea5, #b48cff 55%, #5fb8ff); box-shadow: 0 10px 30px -14px rgba(255, 62, 165, .7); }
+.ticker-track { display: flex; width: max-content; animation: ticker 32s linear infinite; }
+.ticker-run { display: flex; flex: none; }
+.ticker span { color: #fff; font-weight: 800; font-size: clamp(.95rem, 1.6vw, 1.2rem); white-space: nowrap; padding: 0 22px; letter-spacing: .01em; }
+.ticker span + span::before { content: "✦"; margin-right: 22px; opacity: .75; font-size: .8em; }
+.ticker-run span:first-child::before { content: "✦"; margin-right: 22px; opacity: .75; font-size: .8em; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+html, body { overflow-x: clip; }

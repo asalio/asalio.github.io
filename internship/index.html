@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612111126">
+<link rel="stylesheet" href="styles.css?v=202612111128">
 </head>
 <body>
 
@@ -24,6 +24,7 @@
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Asal Ochyan, back to top"><span class="brand-dot" aria-hidden="true"></span>Asal Ochyan</a>
     <nav aria-label="Sections">
+      <a href="#bring">About</a>
       <a href="#work">Work</a>
       <a href="#path">Experience</a>
       <a href="#skills">Skills</a>
@@ -68,6 +69,34 @@
   </div>
 </section>
 
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><div class="ticker-run"><span>open to AI roles</span><span>Lisbon ☀︎</span><span>AI × law ♡</span><span>1,500 prompts tested</span><span>7 EU laws checked</span><span>Python girlie 🐍</span><span>alignment ≠ diversity</span><span>ask me about the AI Act ✧</span></div><div class="ticker-run"><span>open to AI roles</span><span>Lisbon ☀︎</span><span>AI × law ♡</span><span>1,500 prompts tested</span><span>7 EU laws checked</span><span>Python girlie 🐍</span><span>alignment ≠ diversity</span><span>ask me about the AI Act ✧</span></div></div></div>
+
+<!-- ================= AT A GLANCE ================= -->
+<section class="glance" aria-label="At a glance">
+  <div class="wrap">
+    <ul class="facts">
+      <li><b>BSc Artificial Intelligence</b><span>with a minor in Law &amp; Technology, Vrije Universiteit Amsterdam</span></li>
+      <li><b>LL.M. AI &amp; Law</b><span>University of Lisbon, 2026 to now</span></li>
+      <li><b>5 language models, 1,500 prompts</b><span>evaluated in my thesis</span></li>
+      <li><b>7 EU laws, in 2 languages</b><span>checked by the citation tool I built</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= WHAT I BRING ================= -->
+<section id="bring" class="sec" aria-labelledby="bring-h">
+  <div class="wrap">
+    <h2 id="bring-h">What I bring to a team</h2>
+    <p class="sec-lead">I sit where AI engineering meets the rules it has to follow, and I’m comfortable on both sides.</p>
+    <div class="bring">
+      <div><h3>Technical hands</h3><p>Python, SQL, machine learning and NLP. I build pipelines, run experiments and test models properly: evaluation, error analysis and statistics.</p></div>
+      <div><h3>Language models</h3><p>I’ve generated, compared and measured output from ChatGPT, Llama, Qwen, Gemma and Apertus through their APIs, and I know where they go wrong.</p></div>
+      <div><h3>Legal literacy</h3><p>I know what the EU AI Act, GDPR, DSA and NIS2 ask of AI systems, including the rules on human oversight and record-keeping.</p></div>
+      <div><h3>A verification habit</h3><p>I like results that can be checked. My tools keep a dated record of what they verified, and my analyses can be rerun from the saved data.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= WORK ================= -->
 <section id="work" class="sec" aria-labelledby="work-h">
   <div class="wrap">
@@ -80,8 +109,14 @@
         <p class="kind">Build and report, Lisbon, 2026</p>
         <h3>Legal Citation Checker</h3>
         <p>AI assistants often cite the wrong article of the EU AI Act, because the articles were renumbered between the 2021 proposal and the final law. My tool checks AI-written legal text against the official text of seven EU laws, in English and Portuguese, and keeps a dated record of every check.</p>
-        <p>The report that goes with it measures how often assistants get the article wrong, and what a professional’s duty to verify should include.</p>
-        <ul class="tags"><li>Python</li><li>retrieval</li><li>EU AI Act</li><li>testing</li></ul>
+        <ul class="hl">
+          <li>Catches outdated 2021 numbering, wrong or non-existent articles, and rules stated with no citation.</li>
+          <li>Suggests the correct article with a quotable passage, and applies the fixes you accept.</li>
+          <li>Reads PDF, Word and plain text; covers the AI Act, GDPR, DSA, DMA, Data Act, NIS2 and the Product Liability Directive.</li>
+          <li>Tested on 284 constructed citations: no false alarms on the 113 correct ones, and 53 of 58 outdated numbers caught with the right current article.</li>
+        </ul>
+        <p class="small">Built for my LL.M. report <i>Wrong Article, Confident Answer</i>, on how often AI assistants cite the wrong article and what a professional’s duty to verify should include.</p>
+        <ul class="tags"><li>Python</li><li>Streamlit</li><li>retrieval</li><li>EU AI Act</li><li>automated tests</li></ul>
       </div>
       <div class="panel board-panel">
         <p class="panel-t">Try it: where did an article go?</p>
@@ -109,8 +144,14 @@
         <p class="kind">BSc thesis, VU Amsterdam, 2026</p>
         <h3>AI-induced monoculture</h3>
         <p>Is AI-written text less varied than human writing? I gave five language models (ChatGPT, Llama, Qwen, Gemma and Apertus) the same 1,500 prompts across Q&amp;A, finance and creative writing, and compared their answers with human ones on semantic, lexical and compression diversity.</p>
-        <p>Comparing base and instruction-tuned models points to alignment as the most likely cause. Supervised by Andreas Sauter.</p>
-        <ul class="tags"><li>LLM evaluation</li><li>Python</li><li>statistics</li><li>fairness</li></ul>
+        <ul class="hl">
+          <li>Human baselines from the HC3 and Reddit WritingPrompts datasets; three diversity measures (embedding distance, lexical variety, compression).</li>
+          <li>In factual questions, human answers were more diverse than every aligned model, with effect sizes up to d = 1.72.</li>
+          <li>The largest effect was aligned versus base Llama on compression (d = −2.12), which points to the alignment step as the cause.</li>
+          <li>Paired tests with multiple-comparison correction; every number can be rerun from the saved model responses.</li>
+        </ul>
+        <p class="small">Supervised by Andreas Sauter. <a href="https://github.com/asalio/monoculture-paper" rel="noopener">Read the paper on GitHub</a>.</p>
+        <ul class="tags"><li>LLM evaluation</li><li>Python</li><li>sentence-transformers</li><li>SciPy</li><li>statistics</li></ul>
       </div>
       <figure class="panel spread">
         <div class="spread-viz" aria-hidden="true">
@@ -127,6 +168,10 @@
         <p class="kind">Text Mining for AI, VU, group project</p>
         <h3>NER, sentiment and topic pipeline</h3>
         <p>A pipeline that finds names, places and organisations in text, scores its sentiment and sorts it by topic. We compared a gazetteer with a rule-based tagger, VADER with TextBlob, and tested everything on held-out data.</p>
+        <ul class="hl">
+          <li>Named entities: the gazetteer reached an F1 of 0.86, against 0.62 for the rule-based tagger.</li>
+          <li>Sentiment: VADER was right 60% of the time on the test set, TextBlob 50%.</li>
+        </ul>
         <ul class="tags"><li>NLP</li><li>spaCy</li><li>NLTK</li><li>scikit-learn</li></ul>
       </div>
       <figure class="panel ner">
@@ -175,7 +220,7 @@
       <div>
         <h3 class="col-h">Education</h3>
         <ol class="tl">
-          <li><span class="when">2026–</span><div><b>LL.M. Artificial Intelligence &amp; Law</b><small>University of Lisbon. Paper on human oversight in EU law.</small></div></li>
+          <li><span class="when">2026–</span><div><b>LL.M. Artificial Intelligence &amp; Law</b><small>University of Lisbon. Courses include AI in Legal Practice and its Regulation, and AI for Judges and Arbitrators. Paper on human oversight in EU law.</small></div></li>
           <li><span class="when">2022–</span><div><b>BSc Artificial Intelligence, minor Law &amp; Technology</b><small>Vrije Universiteit Amsterdam. Machine Learning, Text Mining, Multi-Agent Systems, Knowledge and Data, AI and Law.</small>
             <span class="grades"><span>Databases <b>9.5</b></span><span>Human-Computer Interaction <b>9.5</b></span></span></div></li>
           <li><span class="when">2020–22</span><div><b>BSc Computer Science</b><small>Vrije Universiteit Amsterdam, before switching to AI.</small></div></li>
@@ -190,9 +235,12 @@
   <div class="wrap">
     <h2 id="skills-h">Skills</h2>
     <dl class="skills">
-      <div><dt>Engineering</dt><dd>Python, SQL, machine learning, NLP with spaCy and NLTK, retrieval and LLM evaluation, web development</dd></div>
-      <div><dt>Law and governance</dt><dd>EU AI Act, GDPR, human oversight, AI liability, privacy by design</dd></div>
-      <div><dt>Languages</dt><dd>English, Persian, Dutch</dd></div>
+      <div><dt>Programming</dt><dd>Python, SQL, HTML, CSS and JavaScript, Git</dd></div>
+      <div><dt>Machine learning and NLP</dt><dd>scikit-learn, spaCy, NLTK, sentence-transformers, VADER and TextBlob, pandas, NumPy, SciPy, matplotlib</dd></div>
+      <div><dt>Language models</dt><dd>evaluation and benchmarking, prompting, retrieval, working with the OpenAI, Anthropic, Groq and Hugging Face APIs</dd></div>
+      <div><dt>Tools</dt><dd>Streamlit, LaTeX, GitHub</dd></div>
+      <div><dt>Law and governance</dt><dd>EU AI Act, GDPR, DSA, NIS2, human oversight, AI liability, privacy by design</dd></div>
+      <div><dt>Languages</dt><dd>English (fluent), Persian (native), Dutch (intermediate)</dd></div>
     </dl>
   </div>
 </section>
@@ -221,7 +269,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="concordance.js?v=202612111126" defer></script>
-<script src="main.js?v=202612111126" defer></script>
+<script src="concordance.js?v=202612111128" defer></script>
+<script src="main.js?v=202612111128" defer></script>
 </body>
 </html>
