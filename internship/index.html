@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asal Ochyan — AI engineer · LL.M. AI &amp; Law</title>
+<meta name="description" content="Asal Ochyan: AI engineer in Lisbon, open to AI roles. BSc Artificial Intelligence (Vrije Universiteit Amsterdam), LL.M. AI &amp; Law (University of Lisbon). Python, NLP and language-model evaluation.">
+<meta name="theme-color" content="#fbfaff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120d1f" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Asal Ochyan — AI engineer · LL.M. AI &amp; Law">
+<meta property="og:description" content="Open to AI roles in Lisbon. I build and test AI systems, and I know the EU rules they have to meet.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Asal Ochyan, back to top"><span class="brand-dot" aria-hidden="true"></span>Asal Ochyan</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#path">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="../cv/Asal_Ochyan_CV.pdf" download>Download CV</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="name">
+  <div class="wrap">
+    <div class="name-stage" id="stage">
+      <h1 id="name"><span class="w">Asal</span> <span class="w">Ochyan</span></h1>
+      <canvas id="dots" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero-grid">
+      <div class="pitch">
+        <p class="role"><span class="live" aria-hidden="true"></span>AI engineer, LL.M. in AI &amp; Law. Lisbon, open to AI roles.</p>
+        <p class="lead">I build and test AI systems, and I know the EU rules they have to meet.</p>
+        <div class="cta">
+          <a class="btn" href="mailto:asaleouchian@gmail.com">Email me</a>
+          <a class="btn ghost" href="../cv/Asal_Ochyan_CV.pdf" download>Download CV</a>
+          <a class="btn ghost" href="https://github.com/asalio" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="toy" id="toy" hidden>
+        <p>My name is drawn with 1,500 dots, one for each prompt in my thesis. Move your cursor through them, then align them.</p>
+        <button type="button" class="toy-btn" id="align" aria-pressed="false">Align the model</button>
+        <p class="toy-note" id="toy-note" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section id="work" class="sec" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Selected work</h2>
+    <p class="sec-lead">Three projects that show what I do: evaluate language models, build tools that check AI output, and turn text into data.</p>
+
+    <!-- Citation checker -->
+    <article class="proj">
+      <div class="proj-txt">
+        <p class="kind">Build and report, Lisbon, 2026</p>
+        <h3>Legal Citation Checker</h3>
+        <p>AI assistants often cite the wrong article of the EU AI Act, because the articles were renumbered between the 2021 proposal and the final law. My tool checks AI-written legal text against the official text of seven EU laws, in English and Portuguese, and keeps a dated record of every check.</p>
+        <p>The report that goes with it measures how often assistants get the article wrong, and what a professional’s duty to verify should include.</p>
+        <ul class="tags"><li>Python</li><li>retrieval</li><li>EU AI Act</li><li>testing</li></ul>
+      </div>
+      <div class="panel board-panel">
+        <p class="panel-t">Try it: where did an article go?</p>
+        <p class="board-static" id="lk-static">Article 52 of the 2021 proposal is Article 50 in the final AI Act. Article 29 is now Article 26.</p>
+        <form class="lk" id="lk" hidden>
+          <div class="board" id="board" aria-hidden="true">
+            <div class="row"><span class="lbl">2021 draft</span><span class="cells" data-row="0"></span></div>
+            <div class="row"><span class="lbl">Final law</span><span class="cells" data-row="1"></span></div>
+          </div>
+          <p class="lk-out" id="lk-out" aria-live="polite"></p>
+          <div class="lk-ctl">
+            <label for="lk-n">Article in the 2021 proposal</label>
+            <input id="lk-n" type="number" min="1" max="85" value="52" inputmode="numeric">
+            <div class="quick" role="group" aria-label="Examples">
+              <button type="button" data-art="52">52</button><button type="button" data-art="29">29</button><button type="button" data-art="71">71</button><button type="button" data-art="4">4</button><button type="button" id="lk-rand">Random</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </article>
+
+    <!-- Thesis -->
+    <article class="proj flip">
+      <div class="proj-txt">
+        <p class="kind">BSc thesis, VU Amsterdam, 2026</p>
+        <h3>AI-induced monoculture</h3>
+        <p>Is AI-written text less varied than human writing? I gave five language models (ChatGPT, Llama, Qwen, Gemma and Apertus) the same 1,500 prompts across Q&amp;A, finance and creative writing, and compared their answers with human ones on semantic, lexical and compression diversity.</p>
+        <p>Comparing base and instruction-tuned models points to alignment as the most likely cause. Supervised by Andreas Sauter.</p>
+        <ul class="tags"><li>LLM evaluation</li><li>Python</li><li>statistics</li><li>fairness</li></ul>
+      </div>
+      <figure class="panel spread">
+        <div class="spread-viz" aria-hidden="true">
+          <div><svg id="sv-h" viewBox="0 0 200 140"></svg><span>Human answers</span></div>
+          <div><svg id="sv-a" viewBox="0 0 200 140"></svg><span>AI answers</span></div>
+        </div>
+        <figcaption>For <b>87–98%</b> of questions, the AI answers were closer to each other than to any human answer.</figcaption>
+      </figure>
+    </article>
+
+    <!-- NLP -->
+    <article class="proj">
+      <div class="proj-txt">
+        <p class="kind">Text Mining for AI, VU, group project</p>
+        <h3>NER, sentiment and topic pipeline</h3>
+        <p>A pipeline that finds names, places and organisations in text, scores its sentiment and sorts it by topic. We compared a gazetteer with a rule-based tagger, VADER with TextBlob, and tested everything on held-out data.</p>
+        <ul class="tags"><li>NLP</li><li>spaCy</li><li>NLTK</li><li>scikit-learn</li></ul>
+      </div>
+      <figure class="panel ner">
+        <p class="ner-s" id="ner">
+          <mark data-l="person">Asal</mark> left <mark data-l="place">Tehran</mark> in <mark data-l="date">2019</mark> to study AI at <mark data-l="org">Vrije Universiteit Amsterdam</mark>, and now lives in <mark data-l="place">Lisbon</mark>.
+        </p>
+        <button type="button" class="ner-btn" id="ner-run" hidden>Run the tagger again</button>
+        <figcaption>What the pipeline tags, on a sentence about me. On the test set it found entities with an F1 score of <b>0.86</b>.</figcaption>
+      </figure>
+    </article>
+
+    <h3 class="more-h">More projects</h3>
+    <ul class="more">
+      <li>
+        <p class="kind">LL.M. paper, Lisbon, 2026</p>
+        <h4>The Human in the Loop as a Legal Fiction</h4>
+        <p>EU law checks whether a human was present for an AI decision, never whether they actually judged it. The paper proposes recording what the reviewer saw and when they disagreed.</p>
+      </li>
+      <li>
+        <p class="kind">Ethical AI, VU, group project</p>
+        <h4>The Developer’s Dilemma</h4>
+        <p>A decision game about running a social media platform. I designed the mechanics and tied each scenario to a real trade-off between safety, engagement and public responsibility.</p>
+      </li>
+      <li>
+        <p class="kind">Freelance, 2023 to 2025</p>
+        <h4>Web developer</h4>
+        <p>Designed and built websites for Amsterdam businesses: responsive, search-friendly, with contact forms and privacy notices.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE & EDUCATION ================= -->
+<section id="path" class="sec" aria-labelledby="path-h">
+  <div class="wrap">
+    <h2 id="path-h">Experience and education</h2>
+    <div class="path">
+      <div>
+        <h3 class="col-h">Experience</h3>
+        <ol class="tl">
+          <li class="next"><span class="when">Next</span><div><b>An AI role in Lisbon</b><small>Ideally evaluation, NLP or AI governance work.</small></div></li>
+          <li><span class="when">2023–25</span><div><b>Freelance web developer</b><small>Amsterdam. Websites for local businesses.</small></div></li>
+          <li><span class="when">2017</span><div><b>Tutor, librarian and charity organiser</b><small>Tehran. English tutoring, a school library, and an anti child-labour charity.</small></div></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="col-h">Education</h3>
+        <ol class="tl">
+          <li><span class="when">2026–</span><div><b>LL.M. Artificial Intelligence &amp; Law</b><small>University of Lisbon. Paper on human oversight in EU law.</small></div></li>
+          <li><span class="when">2022–</span><div><b>BSc Artificial Intelligence, minor Law &amp; Technology</b><small>Vrije Universiteit Amsterdam. Machine Learning, Text Mining, Multi-Agent Systems, Knowledge and Data, AI and Law.</small>
+            <span class="grades"><span>Databases <b>9.5</b></span><span>Human-Computer Interaction <b>9.5</b></span></span></div></li>
+          <li><span class="when">2020–22</span><div><b>BSc Computer Science</b><small>Vrije Universiteit Amsterdam, before switching to AI.</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="sec" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="skills">
+      <div><dt>Engineering</dt><dd>Python, SQL, machine learning, NLP with spaCy and NLTK, retrieval and LLM evaluation, web development</dd></div>
+      <div><dt>Law and governance</dt><dd>EU AI Act, GDPR, human oversight, AI liability, privacy by design</dd></div>
+      <div><dt>Languages</dt><dd>English, Persian, Dutch</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="sec contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Hiring for an AI team? Let’s talk.</h2>
+    <p>I’m in Lisbon and open to AI roles, and to collaborations in legal tech and AI governance. Write to me at <a href="mailto:asaleouchian@gmail.com">asaleouchian@gmail.com</a>.</p>
+    <div class="cta">
+      <a class="btn big" href="mailto:asaleouchian@gmail.com">Email me</a>
+      <a class="btn big ghost" href="../cv/Asal_Ochyan_CV.pdf" download>Download CV</a>
+      <a class="btn big ghost" href="https://github.com/asalio" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Asal Ochyan. Hand-written HTML, CSS and JavaScript.</span>
+    <a href="../index.html">See the louder version of this site</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="concordance.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>

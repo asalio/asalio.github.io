@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asal Ochyan — CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 400 9pt/1.4 'Space Grotesk', sans-serif; color: #1d0b1a; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 296mm; overflow: hidden; padding: 12mm 15mm 10mm; display: grid; grid-template-columns: 1fr 58mm; gap: 0 9mm; align-content: start; }
+  header { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: end; border-bottom: 2px solid #1d0b1a; padding-bottom: 4mm; margin-bottom: 5mm; }
+  h1 { font: 900 30pt/0.9 'Unbounded', sans-serif; letter-spacing: -0.04em; }
+  h1 span { color: #ff3ea5; }
+  .role { font: 500 11pt 'Space Grotesk'; margin-top: 3mm; }
+  .contact { text-align: right; font: 400 8pt/1.7 'JetBrains Mono', monospace; color: #5b1f4d; }
+  h2 { font: 700 8pt 'JetBrains Mono', monospace; letter-spacing: .18em; text-transform: uppercase; color: #d4157f; margin: 0 0 2.5mm; padding-bottom: 1.2mm; border-bottom: 1px solid #f3cfe2; }
+  section { margin-bottom: 4mm; }
+  .item { margin-bottom: 2.4mm; break-inside: avoid; }
+  .top { display: flex; justify-content: space-between; gap: 4mm; }
+  .top b { font-weight: 700; font-size: 10pt; }
+  .when { font: 400 8pt 'JetBrains Mono', monospace; color: #7a4a6e; white-space: nowrap; }
+  .where { color: #5b1f4d; font-weight: 500; }
+  ul { padding-left: 4mm; margin-top: 1mm; }
+  li { margin-bottom: .6mm; }
+  aside .block { margin-bottom: 4.5mm; }
+  .tags { display: flex; flex-wrap: wrap; gap: 1.4mm; }
+  .tags span { font: 400 7.6pt 'JetBrains Mono', monospace; background: #fbe9f3; border: 1px solid #f3cfe2; border-radius: 1.5mm; padding: .7mm 1.8mm; }
+  .grades div { display: flex; justify-content: space-between; font: 400 8pt 'JetBrains Mono', monospace; padding: .5mm 0; border-bottom: 1px dotted #f3cfe2; }
+  p.sum { font-size: 9.5pt; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>Asal Ochyan<span>.</span></h1>
+      <div class="role">AI engineer · LL.M. AI &amp; Law</div>
+    </div>
+    <div class="contact">asaleouchian@gmail.com<br>Lisbon, Portugal<br>github.com/asalio</div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Profile</h2>
+      <p class="sum">Trained in artificial intelligence at Vrije Universiteit Amsterdam, now completing an LL.M. in Artificial Intelligence and Law at the University of Lisbon. I combine hands-on machine learning and NLP with working knowledge of the EU AI Act and GDPR. My focus: when AI shapes a decision, can anyone prove how it was made? Open to roles in forensic AI, legal tech and AI governance research.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item"><div class="top"><b>LL.M. Artificial Intelligence &amp; Law</b><span class="when">2026 – present</span></div><div class="where">Faculty of Law, University of Lisbon</div>
+        <ul><li>Paper: “The Human in the Loop as a Legal Fiction: Presence, Conditions and the Evidential Gap in EU Human Oversight Law” (Nov 2026).</li></ul></div>
+      <div class="item"><div class="top"><b>BSc Artificial Intelligence, minor Law &amp; Technology</b><span class="when">2022 – 2026</span></div><div class="where">Vrije Universiteit Amsterdam</div>
+        <ul><li>Thesis: “AI-Induced Monoculture: Homogenization and Diversity Loss in AI Systems”. Supervisor: Andreas Sauter.</li>
+        <li>Coursework: machine learning, multi-agent systems, NLP and text mining, knowledge and data, AI and law, robot law, ethical AI, AI in health.</li></ul></div>
+      <div class="item"><div class="top"><b>BSc Computer Science (coursework)</b><span class="when">2020 – 2022</span></div><div class="where">Vrije Universiteit Amsterdam · moved to the AI programme</div></div>
+      <div class="item"><div class="top"><b>International foundation year, physics</b><span class="when">2019 – 2020</span></div><div class="where">Holland International Study Centre, Amsterdam</div></div>
+    </section>
+
+    <section>
+      <h2>Research &amp; projects</h2>
+      <div class="item"><div class="top"><b>Legal Citation Checker</b><span class="when">2026</span></div><div class="where">University of Lisbon · AI for Judges and Arbitrators</div>
+        <ul><li>Checks AI-written legal text against the official text of seven EU laws in English and Portuguese, flags wrong or missing citations and produces a dated verification record.</li>
+        <li>Embedding and TF-IDF retrieval, grounded LLM verification with exact-quote checks, an evaluation harness and 29 automated tests.</li></ul></div>
+      <div class="item"><div class="top"><b>AI-induced monoculture</b><span class="when">2025 – 2026</span></div>
+        <ul><li>How reliance on a small set of shared models homogenizes outputs and decisions, and the risks for diversity, fairness and resilience.</li></ul></div>
+      <div class="item"><div class="top"><b>NLP text-mining pipeline</b><span class="when">2026</span></div>
+        <ul><li>Group project: named-entity recognition, sentiment analysis (VADER) and topic classification with spaCy and NLTK.</li></ul></div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item"><div class="top"><b>Freelance web developer</b><span class="when">Jul 2023 – Feb 2025</span></div><div class="where">Private clients, Amsterdam</div>
+        <ul><li>Designed and shipped a fast, responsive website for a local company, with contact form, basic SEO and a GDPR-compliant privacy notice.</li></ul></div>
+      <div class="item"><div class="top"><b>English tutor · School librarian · Café staff</b><span class="when">2017 – 2019</span></div><div class="where">Tehran, Iran</div></div>
+    </section>
+  </main>
+
+  <aside>
+    <div class="block"><h2>Engineering</h2><div class="tags"><span>Python</span><span>SQL</span><span>Machine learning</span><span>NLP</span><span>spaCy · NLTK</span><span>Retrieval</span><span>LLM evaluation</span><span>Multi-agent systems</span><span>Symbolic AI</span><span>Web development</span></div></div>
+    <div class="block"><h2>Law &amp; governance</h2><div class="tags"><span>EU AI Act</span><span>GDPR</span><span>Human oversight</span><span>AI liability</span><span>Privacy by design</span></div></div>
+    <div class="block"><h2>Research</h2><div class="tags"><span>AI ethics &amp; fairness</span><span>Model evaluation</span><span>Requirements engineering</span><span>Legal analysis</span></div></div>
+    <div class="block grades"><h2>Selected grades (VU)</h2>
+      <div><span>Human-Computer Interaction</span><b>9.5</b></div><div><span>Databases</span><b>9.5</b></div><div><span>Probability &amp; Statistics</span><b>9.0</b></div>
+      <div><span>Computational Thinking</span><b>9.0</b></div><div><span>Project Intelligent Systems</span><b>8.5</b></div><div><span>Ethical AI</span><b>8.5</b></div><div><span>AI and Law</span><b>8.0</b></div><div><span>Text Mining for AI</span><b>8.0</b></div></div>
+    <div class="block"><h2>Languages</h2><div class="grades"><div><span>Persian</span><b>Native</b></div><div><span>English</span><b>Fluent</b></div><div><span>Dutch</span><b>Intermediate</b></div></div></div>
+    <div class="block"><h2>Volunteering</h2><p>Organiser, student charity against child labour (Khane Khorshid), Tehran.<br>Former volunteer, NL Cares, Amsterdam.</p></div>
+  </aside>
+</div>
+</body>
+</html>
