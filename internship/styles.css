@@ -445,3 +445,10 @@ html, body { overflow-x: clip; }
 .nav .switch:hover { background: color-mix(in srgb, var(--pink) 12%, transparent); }
 @media (max-width: 680px) { .nav .switch { margin-left: auto; padding: 5px 10px; font-size: .85rem; } .nav-in { gap: 10px; } }
 @media (max-width: 400px) { .nav-in > .btn.small { display: none; } }
+
+/* both versions on the first screen (2026-12-12) */
+.versions { margin: 22px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; color: var(--muted); font-size: .98rem; }
+.versions a { text-decoration: none; font-weight: 650; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--panel-edge); color: var(--ink); }
+.versions .v-calm { background: var(--panel); }
+.versions .v-loud { color: #fff; border-color: transparent; background: linear-gradient(90deg, #ff3ea5, #b48cff); box-shadow: 0 6px 18px -8px rgba(255, 62, 165, .8); }
+.versions .v-loud:hover { filter: brightness(1.08); }
