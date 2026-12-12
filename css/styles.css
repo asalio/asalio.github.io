@@ -271,3 +271,10 @@ html, body { overflow-x: clip; }
 .menu .r .switch { color: #fff; text-decoration: none; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: linear-gradient(90deg, #ff3ea5, #b48cff); }
 .menu .r .switch:hover { filter: brightness(1.08); }
 .foot a { color: var(--pink); }
+
+/* more glitter and bigger flares (2026-12-12) */
+.spk { opacity: 1; animation-duration: 1.3s; }
+@keyframes fall { 0% { transform: scale(1.3); } to { transform: translate(var(--dx), 44px) rotate(220deg) scale(.15); opacity: 0; } }
+.star { width: 96px; filter: drop-shadow(0 0 10px rgba(255, 255, 255, .95)) drop-shadow(0 0 22px rgba(255, 62, 165, .7)); animation: spin 9s linear infinite, twinkle 2.4s ease-in-out infinite; }
+.star[style*="width:44px"] { width: 64px !important; }
+@keyframes twinkle { 50% { filter: drop-shadow(0 0 18px #fff) drop-shadow(0 0 40px rgba(255, 62, 165, .95)); opacity: .85; } }

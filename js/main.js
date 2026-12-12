@@ -64,19 +64,26 @@
   /* ---------- sparkle trail ---------- */
   if (fine && !reduce) {
     let last = 0;
-    const glyphs = ['✦', '✧'], colours = ['#ff3ea5', '#b48cff', '#5fb8ff'];
+    const glyphs = ['✦', '✧', '✦', '⋆', '♡'], colours = ['#ff3ea5', '#b48cff', '#5fb8ff', '#ffd23f', '#ffffff', '#ff7cc4'];
+    const pick = (a) => a[(Math.random() * a.length) | 0];
     addEventListener('pointermove', (e) => {
       const now = performance.now();
-      if (now - last < 90) return;
+      if (now - last < 35) return;
       last = now;
-      const s = document.createElement('span');
-      s.className = 'spk';
-      s.setAttribute('aria-hidden', 'true');
-      s.textContent = glyphs[(Math.random() * 2) | 0];
-      Object.assign(s.style, { left: e.clientX + 'px', top: e.clientY + 'px', color: colours[(Math.random() * 3) | 0] });
-      s.style.setProperty('--dx', Math.random() * 40 - 20 + 'px');
-      document.body.appendChild(s);
-      setTimeout(() => s.remove(), 1000);
+      for (let k = 0; k < 2; k++) {
+        const s = document.createElement('span');
+        s.className = 'spk';
+        s.setAttribute('aria-hidden', 'true');
+        s.textContent = pick(glyphs);
+        const c = pick(colours);
+        Object.assign(s.style, {
+          left: e.clientX + (Math.random() * 16 - 8) + 'px', top: e.clientY + (Math.random() * 16 - 8) + 'px',
+          color: c, fontSize: 12 + Math.random() * 10 + 'px', textShadow: `0 0 6px ${c}, 0 0 12px ${c}`,
+        });
+        s.style.setProperty('--dx', Math.random() * 60 - 30 + 'px');
+        document.body.appendChild(s);
+        setTimeout(() => s.remove(), 1300);
+      }
     });
   }
 
