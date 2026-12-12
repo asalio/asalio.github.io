@@ -439,3 +439,9 @@ html, body { overflow-x: clip; }
 .very-me li:nth-child(6n+6) { background: #ffe0cc; transform: rotate(1deg); }
 .very-me li:hover { transform: rotate(0) scale(1.06); }
 @media (max-width: 960px) { .me { grid-template-columns: 1fr; } }
+
+/* link to the loud version (2026-12-12) */
+.nav .switch { text-decoration: none; font-weight: 650; font-size: .95rem; color: var(--pink); border: 2px solid currentColor; padding: 6px 14px; border-radius: 999px; white-space: nowrap; }
+.nav .switch:hover { background: color-mix(in srgb, var(--pink) 12%, transparent); }
+@media (max-width: 680px) { .nav .switch { margin-left: auto; padding: 5px 10px; font-size: .85rem; } .nav-in { gap: 10px; } }
+@media (max-width: 400px) { .nav-in > .btn.small { display: none; } }
