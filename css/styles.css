@@ -282,3 +282,15 @@ html, body { overflow-x: clip; }
 /* invited talk card (2026-12-14) */
 .x-talk { grid-column: 1 / -1; }
 .x-talk h3 { max-width: 40ch; }
+
+/* richer invited-talk card (2026-12-14) */
+.x-talk { grid-column: 1 / -1; grid-row: span 2; display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center;
+  background: radial-gradient(120% 140% at 100% 0%, rgba(255, 62, 165, .35), transparent 55%), radial-gradient(90% 120% at 0% 100%, rgba(180, 140, 255, .25), transparent 60%), #1c0f22; }
+.x-talk h3 { max-width: 22ch; }
+.x-talk .talk-txt p { max-width: 52ch; }
+.talk-stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.talk-stats li { border: 1px solid rgba(255, 211, 234, .2); border-radius: 16px; padding: 12px 14px; background: rgba(255, 255, 255, .04); }
+.talk-stats b { display: block; font: 900 clamp(1.5rem, 2.6vw, 2.2rem)/1 var(--display); color: var(--pink); letter-spacing: -.02em; }
+.talk-stats li:first-child b { background: linear-gradient(90deg, #ff3ea5, #b48cff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.talk-stats span { display: block; font-size: 12px; color: #e8cfe0; margin-top: 6px; line-height: 1.35; }
+@media (max-width: 900px) { .x-talk { grid-template-columns: 1fr; } }
