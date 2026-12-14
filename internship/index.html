@@ -126,7 +126,7 @@
 <section id="work" class="sec" aria-labelledby="work-h">
   <div class="wrap">
     <h2 id="work-h">Selected work</h2>
-    <p class="sec-lead">Three projects that show what I do: evaluate language models, build tools that check AI output, and turn text into data.</p>
+    <p class="sec-lead">Four projects that show what I do: evaluate language models, build tools that check AI output, and turn legal and other text into data.</p>
 
     <!-- Citation checker -->
     <article class="proj">
@@ -187,8 +187,36 @@
       </figure>
     </article>
 
-    <!-- NLP -->
+    <!-- Legal embeddings -->
     <article class="proj">
+      <div class="proj-txt">
+        <p class="kind">Machine Learning, VU, individual paper, 2025</p>
+        <h3>Legal vs general text embeddings</h3>
+        <p>Can a model tell which human rights were at stake from the facts of a case? Using 11,000 cases of the European Court of Human Rights, I predicted which articles of the Convention were allegedly violated, and tested whether a model trained on legal text (LEGAL-BERT) gives better features than a general one (all-MiniLM).</p>
+        <ul class="hl">
+          <li>Three classifiers (kNN, random forest, logistic regression) on each type of embedding, each tuned with Bayesian hyperparameter search.</li>
+          <li>Legal embeddings beat general ones for every classifier and on every metric: F1, precision and recall.</li>
+          <li>All six models beat a random and a majority-class baseline.</li>
+        </ul>
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>LEGAL-BERT</li><li>Hugging Face</li><li>multi-label classification</li></ul>
+      </div>
+      <figure class="panel emb">
+        <p class="panel-t">Test score (F1-micro), higher is better</p>
+        <div class="emb-key" aria-hidden="true"><span class="k-legal">Legal embeddings</span><span class="k-gen">General embeddings</span></div>
+        <dl class="emb-bars">
+          <dt>kNN</dt>
+          <dd><span class="bar legal" style="--v:.61">0.61</span><span class="bar gen" style="--v:.46">0.46</span></dd>
+          <dt>Logistic regression</dt>
+          <dd><span class="bar legal" style="--v:.60">0.60</span><span class="bar gen" style="--v:.51">0.51</span></dd>
+          <dt>Random forest</dt>
+          <dd><span class="bar legal" style="--v:.51">0.51</span><span class="bar gen" style="--v:.37">0.37</span></dd>
+        </dl>
+        <figcaption>Legal embeddings won with all three classifiers. The best model reached <b>0.61</b>, against <b>0.51</b> for the best general one.</figcaption>
+      </figure>
+    </article>
+
+    <!-- NLP -->
+    <article class="proj flip">
       <div class="proj-txt">
         <p class="kind">Text Mining for AI, VU, group project</p>
         <h3>NER, sentiment and topic pipeline</h3>
