@@ -233,6 +233,8 @@ img, svg, canvas { display: block; }
 .more { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--ink); }
 .more li { padding: 24px 28px 8px 0; }
 .more li + li { padding-left: 28px; border-left: 1px solid var(--line); }
+.more li:nth-child(3n+1) { padding-left: 0; border-left: 0; }
+.more li:nth-child(n+4) { border-top: 1px solid var(--line); }
 .more h4 { font-size: 1.3rem; letter-spacing: -0.02em; margin-bottom: 10px; }
 .more p:not(.kind) { font-size: 1rem; }
 
