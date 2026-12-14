@@ -278,3 +278,7 @@ html, body { overflow-x: clip; }
 .star { width: 96px; filter: drop-shadow(0 0 10px rgba(255, 255, 255, .95)) drop-shadow(0 0 22px rgba(255, 62, 165, .7)); animation: spin 9s linear infinite, twinkle 2.4s ease-in-out infinite; }
 .star[style*="width:44px"] { width: 64px !important; }
 @keyframes twinkle { 50% { filter: drop-shadow(0 0 18px #fff) drop-shadow(0 0 40px rgba(255, 62, 165, .95)); opacity: .85; } }
+
+/* invited talk card (2026-12-14) */
+.x-talk { grid-column: 1 / -1; }
+.x-talk h3 { max-width: 40ch; }
