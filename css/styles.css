@@ -117,8 +117,8 @@ h1 .amp { font: italic 400 .62em var(--serif); letter-spacing: -.01em; -webkit-t
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- sections ---------- */
-section.block { padding: 110px 4vw; }
-.sh { display: flex; justify-content: space-between; align-items: end; margin-bottom: 34px; gap: 20px; }
+section.block { padding: 72px 4vw; }
+.sh { display: flex; justify-content: space-between; align-items: end; margin-bottom: 28px; gap: 20px; }
 .sh h2 { font: 900 clamp(36px, 5.5vw, 84px)/.9 var(--display); letter-spacing: -.05em; }
 .sh h2 em { font: italic 400 1.05em var(--serif); color: var(--pink); letter-spacing: -.02em; }
 .sh p { font: 400 12px/1.6 var(--mono); max-width: 320px; text-align: right; color: var(--plum); }
@@ -188,7 +188,7 @@ section.block { padding: 110px 4vw; }
 .contact h2 { font: 900 clamp(40px, 7vw, 110px)/.92 var(--display); letter-spacing: -.05em; }
 .contact h2 em { font: italic 400 1.05em var(--serif); color: var(--pink); }
 .contact p { max-width: 520px; margin: 20px auto 0; font-size: 17px; line-height: 1.5; color: var(--body); }
-.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 90px; padding-top: 18px; border-top: 1px solid rgba(91,31,77,.15); font: 400 11px var(--mono); color: var(--plum); letter-spacing: .06em; }
+.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 60px; padding-top: 18px; border-top: 1px solid rgba(91,31,77,.15); font: 400 11px var(--mono); color: var(--plum); letter-spacing: .06em; }
 
 /* sparkles */
 .spk { position: fixed; pointer-events: none; z-index: 100; font-size: 11px; opacity: .8; animation: fall 1s ease-out forwards; }

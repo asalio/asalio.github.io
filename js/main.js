@@ -130,7 +130,7 @@
 
   /* ---------- paper toggle ---------- */
   const answers = [
-    'Was a human present? Was one assigned? Tick, tick. Nobody records what they saw or whether they ever disagreed.',
+    'Was a human present? Was one assigned? Nobody records what they saw or whether they disagreed.',
     'Regulate what the system is allowed to suggest, and record the overseer’s own view, so presence can be tested against judgement.',
   ];
   const btns = document.querySelectorAll('.toggle button');
