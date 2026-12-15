@@ -107,6 +107,17 @@ h1 .spark.s2 { width: .16em; height: .16em; top: -.62em; margin-left: .04em; ani
   transform: rotate(-9deg); opacity: 0; animation: stamp .5s 2.4s cubic-bezier(.3,1.8,.5,1) forwards; }
 @keyframes stamp { from { opacity: 0; transform: rotate(-9deg) scale(2); } to { opacity: .9; transform: rotate(-9deg) scale(1); } }
 
+/* citation checker window (wide screens only) */
+.chk { display: none; left: calc(50% - 160px); bottom: 8vh; width: 320px; }
+.chk pre { background: var(--ink); color: var(--bubble); font: 400 12px/1.8 var(--mono); padding: 16px 18px; white-space: pre-wrap; }
+.chk .p { color: var(--pink); }
+.chk s { color: #b88fae; }
+.chk b { color: var(--mint); font-weight: 700; }
+.chk .g { color: var(--mint); }
+.chk .ln { animation: chk-in .5s var(--d) both; }
+@keyframes chk-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (min-width: 1480px) { .chk { display: block; } }
+
 /* stickers */
 .stk { position: absolute; z-index: 6; user-select: none; }
 .star { width: 70px; animation: spin 9s linear infinite; }
