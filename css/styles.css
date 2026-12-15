@@ -149,7 +149,7 @@ section.block { padding: 110px 4vw; }
 .dark .tags li { background: #2b1228; border-color: #4a2342; color: var(--bubble); }
 
 /* evidence locker (bento) */
-.bento { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 150px; gap: 14px; }
+.bento { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: minmax(150px, auto); gap: 14px; }
 .x-thesis, .x-paper { grid-column: span 3; grid-row: span 2; }
 .x-checker, .x-grades { grid-column: span 2; grid-row: span 2; }
 .x-nlp, .x-langs { grid-column: span 2; }
